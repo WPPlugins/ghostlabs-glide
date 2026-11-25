@@ -2,7 +2,7 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "ghostlabs/glide-testimonial-rating",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "title": "Glide Testimonial Rating",
   "category": "design",
   "icon": "star-filled",

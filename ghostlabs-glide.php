@@ -3,7 +3,7 @@
  * Plugin Name:       GhostLabs Glide
  * Plugin URI:        https://theghostlab.io/glide
  * Description:       Content slider plugin. Free edition (content slider mode).
- * Version:           1.0.4
+ * Version:           1.0.5
  * Requires at least: 6.6
  * Requires PHP:      8.1
  * Author:            GhostLabs
@@ -29,7 +29,7 @@ if ( ! defined( 'GHOSTLABS_GLIDE_EDITION' ) ) {
 	define( 'GHOSTLABS_GLIDE_EDITION', 'free' );
 }
 if ( ! defined( 'GHOSTLABS_GLIDE_VERSION' ) ) {
-	define( 'GHOSTLABS_GLIDE_VERSION', '1.0.4' );
+	define( 'GHOSTLABS_GLIDE_VERSION', '1.0.5' );
 }
 if ( ! defined( 'GHOSTLABS_GLIDE_PLUGIN_PATH' ) ) {
 	define( 'GHOSTLABS_GLIDE_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );

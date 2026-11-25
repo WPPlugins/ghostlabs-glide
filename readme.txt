@@ -4,7 +4,7 @@ Tags: slider, carousel, blocks, scrollytelling, sticky
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -180,6 +180,15 @@ repeats these steps under "Already own Glide Pro?".
 3. The Sticky Chapters layout, with its contents rail.
 
 == Changelog ==
+
+= 1.0.5 =
+* Fixed: pausing or finishing a slide's video with its own controls no longer
+  restarts the slider's autoplay while your pointer or keyboard focus is in the
+  slider.
+* Fixed: the Sticky Chapters contents rail and testimonial citations are easier
+  to read on themes with lighter grey text.
+* Fixed: in the editor, a layout card that is still loading now looks
+  unavailable and no longer highlights on hover.
 
 = 1.0.4 =
 * Bug fixes.
