@@ -49,7 +49,7 @@ final class UpsellCopy
     {
         return [
             'contentSlider' => __('Glide Pro is a separate plugin. It adds two modes, Marquee and Parallax, and three tweens for this slider: Scale, Barn Doors and Parallax.', 'ghostlabs-glide'),
-            'stickyScroll'  => __("Glide Pro is a separate plugin. It adds three more sticky-scroll layouts: Sticky Media, Stacking Cards and Horizontal Pin. Its chapter links are made from each step's title, with an Anchor field to pin one.", 'ghostlabs-glide'),
+            'stickyScroll'  => __("Glide Pro is a separate plugin. It adds four more sticky-scroll layouts: Sticky Media, Stacking Cards, Horizontal Pin and Section Headers. Its chapter links are made from each step's title, with an Anchor field to pin one.", 'ghostlabs-glide'),
         ];
     }
 

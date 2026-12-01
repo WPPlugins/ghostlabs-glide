@@ -2,7 +2,7 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "ghostlabs/glide-slide",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "title": "Glide Slide",
   "category": "design",
   "icon": "cover-image",

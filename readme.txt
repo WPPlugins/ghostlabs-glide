@@ -4,7 +4,7 @@ Tags: slider, carousel, blocks, scrollytelling, sticky
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -42,10 +42,10 @@ hover, or a video background with no play and mute buttons.
 
 = Glide Pro =
 
-Glide Pro adds three more sticky-scroll layouts (Sticky Media, Stacking Cards
-and Horizontal Pin), a marquee that loops any blocks left, right, up or down,
-the Scale and Barn Doors transitions for the content slider, and chapter links
-made from each step's title. It is a separate plugin, sold at
+Glide Pro adds four more sticky-scroll layouts (Sticky Media, Stacking Cards,
+Horizontal Pin and Section Headers), a marquee that loops any blocks left,
+right, up or down, the Scale and Barn Doors transitions for the content slider,
+and chapter links made from each step's title. It is a separate plugin, sold at
 <https://theghostlab.io/glide>, and this plugin contains none of its features.
 
 = Accessibility =
@@ -180,6 +180,15 @@ repeats these steps under "Already own Glide Pro?".
 3. The Sticky Chapters layout, with its contents rail.
 
 == Changelog ==
+
+= 1.0.6 =
+* Fixed: in the editor, a Sticky Chapters contents rail across the top of a
+  section inside a dark Group now takes the Group's color, as it does on the
+  page, instead of the theme's background color, which could leave its light
+  text on white.
+* Changed: Settings → Glide, the Glide Pro panel in a sticky-scroll block's
+  sidebar and the Glide Pro section above now say that Glide Pro adds four more
+  sticky-scroll layouts, and name Section Headers among them.
 
 = 1.0.5 =
 * Fixed: pausing or finishing a slide's video with its own controls no longer

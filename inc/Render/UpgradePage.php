@@ -71,13 +71,13 @@ final class UpgradePage
             esc_html__('Every setting lives on the block. Add a Glide block to a post or page, and its settings are in the block sidebar — there is nothing to configure here.', 'ghostlabs-glide')
         );
 
-        // ⚠️ "three more" is `TierMatrix`'s count less this edition's, in a word; `UpgradePageTest`
+        // ⚠️ "four more" is `TierMatrix`'s count less this edition's, in a word; `UpgradePageTest`
         // holds it.
         printf(
             '<p>%s</p>',
             esc_html(sprintf(
                 /* translators: %s: the paid edition's name. */
-                __('%s adds three more sticky-scroll layouts and a marquee — what it includes is below.', 'ghostlabs-glide'),
+                __('%s adds four more sticky-scroll layouts and a marquee — what it includes is below.', 'ghostlabs-glide'),
                 TierMatrix::paidEditionName()
             ))
         );

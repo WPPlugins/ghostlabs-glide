@@ -45,15 +45,15 @@ final class HeroBand
 
         printf('<p class="ghostlabs-glide-hero__eyebrow">%s</p>', esc_html(TierMatrix::paidEditionName()));
 
-        // ⚠️ "Three" is `TierMatrix`'s count less this edition's, in a word; `HeroBandTest` holds it.
+        // ⚠️ "Four" is `TierMatrix`'s count less this edition's, in a word; `HeroBandTest` holds it.
         printf(
             '<h2 class="ghostlabs-glide-hero__headline">%s</h2>',
-            esc_html__('Three more ways to tell a story on scroll.', 'ghostlabs-glide')
+            esc_html__('Four more ways to tell a story on scroll.', 'ghostlabs-glide')
         );
 
         printf(
             '<p class="ghostlabs-glide-hero__sub">%s</p>',
-            esc_html__('Everything the free edition does — plus Sticky Media, Stacking Cards and Horizontal Pin, a marquee of any blocks, chapter links made from each step\'s title, and the Scale and Barn Doors slide transitions.', 'ghostlabs-glide')
+            esc_html__('Everything the free edition does — plus Sticky Media, Stacking Cards, Horizontal Pin and Section Headers, a marquee of any blocks, chapter links made from each step\'s title, and the Scale and Barn Doors slide transitions.', 'ghostlabs-glide')
         );
 
         $this->link->render('ghostlabs-glide-hero__pill');

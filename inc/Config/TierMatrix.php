@@ -35,10 +35,10 @@ final class TierMatrix
     /**
      * How many sticky-scroll layouts the paid edition has, this build's included.
      *
-     * The hero's "Three more ways" and the card's "three more sticky-scroll layouts" are this
+     * The hero's "Four more ways" and the card's "four more sticky-scroll layouts" are this
      * less `freeStickyLayouts()`, said in a word; their tests hold the word to it.
      */
-    public const PAID_STICKY_LAYOUT_COUNT = 4;
+    public const PAID_STICKY_LAYOUT_COUNT = 5;
 
     /** The paid edition's name, as this edition's copy says it. A product name, so not translated. */
     public static function paidEditionName(): string
